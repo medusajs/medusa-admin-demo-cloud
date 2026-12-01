@@ -13,7 +13,7 @@
     "medusa"
   ],
   "scripts": {
-    "build": "medusa build --bundle",
+    "build": "medusa build",
     "start": "medusa start",
     "dev": "medusa develop",
     "test:integration:http": "TEST_TYPE=integration:http NODE_OPTIONS=--experimental-vm-modules jest --silent=false --runInBand --forceExit",
@@ -21,22 +21,23 @@
     "test:unit": "TEST_TYPE=unit NODE_OPTIONS=--experimental-vm-modules jest --silent --runInBand --forceExit"
   },
   "dependencies": {
-    "@medusajs/admin-sdk": "2.23.1-snapshot-20261126110249",
-    "@medusajs/admin-shared": "2.23.1-snapshot-20261126110249",
-    "@medusajs/caching": "2.23.1-snapshot-20261126110249",
-    "@medusajs/cli": "2.23.1-snapshot-20261126110249",
-    "@medusajs/dashboard": "2.23.1-snapshot-20261126110249",
-    "@medusajs/draft-order": "2.23.1-snapshot-20261126110249",
-    "@medusajs/framework": "2.23.1-snapshot-20261126110249",
-    "@medusajs/medusa": "2.23.1-snapshot-20261126110249",
+    "@medusajs/admin-sdk": "2.23.2-preview-20261130205001",
+    "@medusajs/admin-shared": "2.23.2-preview-20261130205001",
+    "@medusajs/bundler": "2.23.2-preview-20261130205001",
+    "@medusajs/caching": "2.23.2-preview-20261130205001",
+    "@medusajs/cli": "2.23.2-preview-20261130205001",
+    "@medusajs/dashboard": "2.23.2-preview-20261130205001",
+    "@medusajs/draft-order": "2.23.2-preview-20261130205001",
+    "@medusajs/framework": "2.23.2-preview-20261130205001",
+    "@medusajs/medusa": "2.23.2-preview-20261130205001",
+    "@medusajs/ui": "4.3.2-preview-20261130205001",
     "@tanstack/react-query": "5.107.1",
-    "react-router-dom": "7.18.5",
     "react-i18next": "18.0.1",
-    "@medusajs/ui": "4.3.1-snapshot-20261126110249",
+    "react-router-dom": "7.18.5",
     "zod": "4.2.0"
   },
   "devDependencies": {
-    "@medusajs/test-utils": "2.23.1-snapshot-20261126110249",
+    "@medusajs/test-utils": "2.23.2-preview-20261130205001",
     "@swc/core": "^1.7.28",
     "@swc/jest": "^0.2.36",
     "@types/jest": "^29.5.13",
