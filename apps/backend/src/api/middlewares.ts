@@ -303,7 +303,8 @@ const blockDemoUserAuthWrites = [
 export default defineMiddlewares({
   routes: [
     {
-      matcher: /^\/admin(\/.*)?$/,
+      // Express matches routes case-insensitively, so this must too.
+      matcher: /^\/admin(\/.*)?$/i,
       method: ["POST", "PUT", "PATCH", "DELETE"],
       middlewares: [blockDemoUserWrites],
     },
